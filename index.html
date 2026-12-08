@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anagram Checker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Anagram Checker</h1>
+    <p>Masukkan dua kata untuk melihat apakah hurufnya sama.</p>
+
+    <form id="checker-form">
+      <label for="word-one">Kata pertama</label>
+      <input id="word-one" type="text" placeholder="Contoh: listen" required>
+
+      <label for="word-two">Kata kedua</label>
+      <input id="word-two" type="text" placeholder="Contoh: silent" required>
+
+      <button type="submit">Periksa</button>
+    </form>
+
+  </main>
+
+  <div id="result-popup" class="popup-backdrop" hidden>
+    <section class="popup-card" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <button id="close-popup" class="popup-close" type="button" aria-label="Tutup">&times;</button>
+      <h2 id="popup-title">Hasil pemeriksaan</h2>
+      <p id="result" aria-live="polite"></p>
+    </section>
+  </div>
+</body>
+</html>
